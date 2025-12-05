@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Psychologue à domicile à La Réunion - Consultations pour particuliers et professionnels. Accompagnement psychologique dans le confort de votre environnement.">
+    <meta name="keywords" content="psychologue, La Réunion, domicile, consultation, thérapie, bien-être, Saint-Denis, Saint-Pierre">
+    <meta name="author" content="[Nom de la psychologue]">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="[Nom] - Psychologue à domicile | La Réunion">
+    <meta property="og:description" content="Accompagnement psychologique personnalisé dans le confort de votre environnement. Particuliers et professionnels.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    
+    <title>[Nom] - Psychologue à domicile | La Réunion</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-cream: #F9F6F1;
+            --color-sage: #A8B5A0;
+            --color-sage-light: #C5D1BE;
+            --color-sage-dark: #7A8B72;
+            --color-terracotta: #C4A484;
+            --color-terracotta-light: #D4C4B0;
+            --color-earth: #5C5347;
+            --color-earth-light: #8B8377;
+            --color-white: #FFFFFF;
+            
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'Mulish', -apple-system, sans-serif;
+            
+            --shadow-soft: 0 4px 20px rgba(92, 83, 71, 0.08);
+            --shadow-medium: 0 8px 30px rgba(92, 83, 71, 0.12);
+            
+            --radius-soft: 20px;
+            --radius-round: 50px;
+            
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-weight: 400;
+            line-height: 1.7;
+            color: var(--color-earth);
+            background-color: var(--color-cream);
+            overflow-x: hidden;
+        }
+
+        /* ===== NAVIGATION ===== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 2rem;
+            transition: var(--transition-smooth);
+        }
+
+        .nav.scrolled {
+            background: rgba(249, 246, 241, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--color-earth);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-earth);
+            text-decoration: none;
+            position: relative;
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-sage);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--color-sage);
+            color: var(--color-white) !important;
+            padding: 0.7rem 1.5rem;
+            border-radius: var(--radius-round);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-cta:hover {
+            background: var(--color-sage-dark);
+            transform: translateY(-2px);
+        }
+
+        .nav-cta::after {
+            display: none !important;
+        }
+
+        .nav-mobile-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .nav-mobile-toggle span {
+            width: 25px;
+            height: 2px;
+            background: var(--color-earth);
+            transition: var(--transition-smooth);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 2rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 70%;
+            height: 150%;
+            background: radial-gradient(ellipse, var(--color-sage-light) 0%, transparent 70%);
+            opacity: 0.4;
+            z-index: 0;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 50%;
+            height: 80%;
+            background: radial-gradient(ellipse, var(--color-terracotta-light) 0%, transparent 70%);
+            opacity: 0.3;
+            z-index: 0;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--color-white);
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-round);
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--color-sage-dark);
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .hero-badge::before {
+            content: '📍';
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 500;
+            line-height: 1.15;
+            color: var(--color-earth);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title span {
+            color: var(--color-sage-dark);
+            font-style: italic;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--color-earth-light);
+            margin-bottom: 2.5rem;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: var(--radius-round);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--color-sage);
+            color: var(--color-white);
+            box-shadow: 0 4px 15px rgba(168, 181, 160, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: var(--color-sage-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(168, 181, 160, 0.5);
+        }
+
+        .btn-secondary {
+            background: var(--color-white);
+            color: var(--color-earth);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .hero-visual {
+            position: relative;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            border-radius: var(--radius-soft);
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            background: linear-gradient(135deg, var(--color-sage-light) 0%, var(--color-terracotta-light) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-image-placeholder {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            color: var(--color-earth-light);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .hero-floating-card {
+            position: absolute;
+            bottom: -20px;
+            left: -30px;
+            background: var(--color-white);
+            padding: 1.2rem 1.5rem;
+            border-radius: var(--radius-soft);
+            box-shadow: var(--shadow-medium);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero-floating-card-title {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--color-sage-dark);
+        }
+
+        .hero-floating-card-text {
+            font-size: 0.85rem;
+            color: var(--color-earth-light);
+        }
+
+        /* ===== SECTIONS COMMON ===== */
+        section {
+            padding: 6rem 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-tag {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--color-sage-dark);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 500;
+            color: var(--color-earth);
+            line-height: 1.2;
+        }
+
+        /* ===== ABOUT ===== */
+        .about {
+            background: var(--color-white);
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image-main {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: var(--radius-soft);
+            box-shadow: var(--shadow-medium);
+            background: linear-gradient(135deg, var(--color-terracotta-light) 0%, var(--color-sage-light) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-image-accent {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 150px;
+            height: 150px;
+            background: var(--color-sage-light);
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        .about-content h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            font-weight: 500;
+            color: var(--color-earth);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .about-content p {
+            color: var(--color-earth-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-credentials {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .credential {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--color-cream);
+            padding: 0.7rem 1.2rem;
+            border-radius: var(--radius-round);
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--color-earth);
+        }
+
+        .credential-icon {
+            font-size: 1.1rem;
+        }
+
+        /* ===== SERVICES ===== */
+        .services {
+            background: var(--color-cream);
+            position: relative;
+        }
+
+        .services::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(to bottom, var(--color-white), var(--color-cream));
+        }
+
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--color-white);
+            padding: 2.5rem;
+            border-radius: var(--radius-soft);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 0;
+            background: var(--color-sage);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .service-card:hover::before {
+            height: 100%;
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--color-sage-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: var(--color-earth);
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--color-earth-light);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-list {
+            list-style: none;
+        }
+
+        .service-list li {
+            padding: 0.4rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            font-size: 0.9rem;
+            color: var(--color-earth);
+        }
+
+        .service-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--color-sage);
+            font-weight: 600;
+        }
+
+        /* ===== APPROACH ===== */
+        .approach {
+            background: var(--color-sage);
+            color: var(--color-white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .approach::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 60%;
+            height: 200%;
+            background: radial-gradient(ellipse, rgba(255,255,255,0.1) 0%, transparent 70%);
+        }
+
+        .approach-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .approach .section-title {
+            color: var(--color-white);
+        }
+
+        .approach .section-tag {
+            color: var(--color-cream);
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .approach-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .approach-number {
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-weight: 600;
+            color: rgba(255,255,255,0.3);
+            margin-bottom: 1rem;
+        }
+
+        .approach-item h3 {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .approach-item p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            line-height: 1.7;
+        }
+
+        /* ===== ZONE ===== */
+        .zone {
+            background: var(--color-white);
+        }
+
+        .zone-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .zone-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .zone-map {
+            background: linear-gradient(135deg, var(--color-sage-light) 0%, var(--color-terracotta-light) 100%);
+            border-radius: var(--radius-soft);
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .zone-map-placeholder {
+            text-align: center;
+            color: var(--color-earth);
+            padding: 2rem;
+        }
+
+        .zone-map-placeholder span {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .zone-details h3 {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 500;
+            color: var(--color-earth);
+            margin-bottom: 1.5rem;
+        }
+
+        .zone-list {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .zone-list li {
+            padding: 0.6rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--color-earth);
+        }
+
+        .zone-list li::before {
+            content: '📍';
+            position: absolute;
+            left: 0;
+        }
+
+        .zone-note {
+            background: var(--color-cream);
+            padding: 1.5rem;
+            border-radius: var(--radius-soft);
+            font-size: 0.9rem;
+            color: var(--color-earth-light);
+        }
+
+        .zone-note strong {
+            color: var(--color-sage-dark);
+        }
+
+        /* ===== TARIFS ===== */
+        .tarifs {
+            background: var(--color-cream);
+        }
+
+        .tarifs-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .tarifs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .tarif-card {
+            background: var(--color-white);
+            padding: 2.5rem;
+            border-radius: var(--radius-soft);
+            box-shadow: var(--shadow-soft);
+            text-align: center;
+            transition: var(--transition-smooth);
+        }
+
+        .tarif-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .tarif-card.featured {
+            border: 2px solid var(--color-sage);
+            position: relative;
+        }
+
+        .tarif-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--color-sage);
+            color: var(--color-white);
+            padding: 0.3rem 1rem;
+            border-radius: var(--radius-round);
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .tarif-title {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: var(--color-earth);
+            margin-bottom: 0.5rem;
+        }
+
+        .tarif-duration {
+            font-size: 0.9rem;
+            color: var(--color-earth-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .tarif-price {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--color-sage-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .tarif-price span {
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .tarif-description {
+            font-size: 0.9rem;
+            color: var(--color-earth-light);
+            line-height: 1.6;
+        }
+
+        .tarifs-note {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            background: var(--color-white);
+            border-radius: var(--radius-soft);
+        }
+
+        .tarifs-note p {
+            color: var(--color-earth-light);
+            font-size: 0.9rem;
+        }
+
+        .tarifs-note strong {
+            color: var(--color-earth);
+        }
+
+        /* ===== CONTACT ===== */
+        .contact {
+            background: var(--color-white);
+        }
+
+        .contact-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: var(--color-earth);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            color: var(--color-earth-light);
+            margin-bottom: 2rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--color-cream);
+            border-radius: var(--radius-soft);
+            text-decoration: none;
+            color: var(--color-earth);
+            transition: var(--transition-smooth);
+        }
+
+        .contact-method:hover {
+            transform: translateX(5px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .contact-method-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--color-sage-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .contact-method-text {
+            font-weight: 500;
+        }
+
+        .contact-method-label {
+            font-size: 0.8rem;
+            color: var(--color-earth-light);
+            font-weight: 400;
+        }
+
+        .contact-form-wrapper {
+            background: var(--color-cream);
+            padding: 2.5rem;
+            border-radius: var(--radius-soft);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-earth);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 1rem;
+            border: 2px solid transparent;
+            border-radius: 12px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            background: var(--color-white);
+            color: var(--color-earth);
+            transition: var(--transition-smooth);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--color-sage);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .contact-form .btn {
+            align-self: flex-start;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--color-earth);
+            color: var(--color-cream);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-main {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            line-height: 1.7;
+        }
+
+        .footer-links h4 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--color-cream);
+            text-decoration: none;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(249, 246, 241, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-legal a {
+            color: var(--color-cream);
+            text-decoration: none;
+            font-size: 0.85rem;
+            opacity: 0.7;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-legal a:hover {
+            opacity: 1;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                order: -1;
+            }
+
+            .hero-image {
+                height: 350px;
+            }
+
+            .hero-floating-card {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                order: -1;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .zone-content {
+                grid-template-columns: 1fr;
+            }
+
+            .tarifs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-main {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-bottom {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .footer-legal {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--color-cream);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                box-shadow: var(--shadow-medium);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-mobile-toggle {
+                display: flex;
+            }
+
+            .hero {
+                padding-top: 6rem;
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ===== ACCESSIBILITY ===== */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">[Nom Prénom]</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#zone">Zone d'intervention</a></li>
+                <li><a href="#tarifs">Tarifs</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#rdv" class="nav-cta">Prendre RDV</a></li>
+            </ul>
+            <div class="nav-mobile-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">La Réunion</div>
+                <h1 class="hero-title">
+                    Votre psychologue<br>
+                    <span>à domicile</span>
+                </h1>
+                <p class="hero-description">
+                    Un accompagnement psychologique personnalisé dans le confort et la sécurité de votre environnement. 
+                    Pour particuliers et professionnels à La Réunion.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#rdv" class="btn btn-primary">
+                        <span>📅</span> Prendre rendez-vous
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        Découvrir mes services
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image">
+                        <p class="hero-image-placeholder">
+                            [Photo professionnelle]<br>
+                            <small>Format recommandé : 600x500px</small>
+                        </p>
+                    </div>
+                </div>
+                <div class="hero-floating-card">
+                    <div class="hero-floating-card-title">10+</div>
+                    <div class="hero-floating-card-text">années d'expérience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-image">
+                <div class="about-image-main">
+                    <p class="hero-image-placeholder">
+                        [Photo secondaire]<br>
+                        <small>Format recommandé : 500x450px</small>
+                    </p>
+                </div>
+                <div class="about-image-accent"></div>
+            </div>
+            <div class="about-content">
+                <h2>Une approche centrée sur vous, dans votre espace de vie</h2>
+                <p>
+                    Psychologue clinicienne diplômée, je propose des consultations à domicile 
+                    pour vous offrir un accompagnement dans un cadre familier et rassurant.
+                </p>
+                <p>
+                    Mon approche [préciser : intégrative / TCC / psychodynamique / humaniste...] 
+                    me permet d'adapter mes interventions à vos besoins spécifiques, que ce soit 
+                    pour des difficultés personnelles, relationnelles, ou professionnelles.
+                </p>
+                <p>
+                    Le domicile permet souvent une parole plus libre et une relation thérapeutique 
+                    plus authentique, particulièrement pour les personnes à mobilité réduite, 
+                    les personnes âgées, ou celles qui préfèrent le confort de leur environnement.
+                </p>
+                <div class="about-credentials">
+                    <div class="credential">
+                        <span class="credential-icon">🎓</span>
+                        Master en Psychologie Clinique
+                    </div>
+                    <div class="credential">
+                        <span class="credential-icon">📋</span>
+                        N° ADELI : [Numéro]
+                    </div>
+                    <div class="credential">
+                        <span class="credential-icon">✨</span>
+                        [Formation complémentaire]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-container">
+            <div class="section-header">
+                <p class="section-tag">Mes services</p>
+                <h2 class="section-title">Un accompagnement adapté à vos besoins</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">👤</div>
+                    <h3>Particuliers - Adultes</h3>
+                    <p>Un espace d'écoute et de soutien pour traverser les moments difficiles de la vie.</p>
+                    <ul class="service-list">
+                        <li>Anxiété et stress</li>
+                        <li>Dépression, burn-out</li>
+                        <li>Difficultés relationnelles</li>
+                        <li>Transitions de vie</li>
+                        <li>Deuil et perte</li>
+                        <li>Développement personnel</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👨‍👩‍👧</div>
+                    <h3>Familles & Couples</h3>
+                    <p>Accompagnement pour améliorer la communication et renforcer les liens.</p>
+                    <ul class="service-list">
+                        <li>Thérapie de couple</li>
+                        <li>Médiation familiale</li>
+                        <li>Soutien à la parentalité</li>
+                        <li>Accompagnement des aidants</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏥</div>
+                    <h3>Structures médico-sociales</h3>
+                    <p>Interventions sur site pour accompagner résidents et équipes.</p>
+                    <ul class="service-list">
+                        <li>EHPAD et résidences seniors</li>
+                        <li>Centres de soins</li>
+                        <li>Foyers d'accueil</li>
+                        <li>Groupes de parole</li>
+                        <li>Supervision d'équipe</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Entreprises & Institutions</h3>
+                    <p>Prévention des risques psychosociaux et bien-être au travail.</p>
+                    <ul class="service-list">
+                        <li>Prévention des RPS</li>
+                        <li>Cellule d'écoute</li>
+                        <li>Accompagnement du changement</li>
+                        <li>Ateliers bien-être</li>
+                        <li>Débriefing post-traumatique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section class="approach" id="approach">
+        <div class="approach-container">
+            <div class="section-header">
+                <p class="section-tag">Comment ça marche</p>
+                <h2 class="section-title">Le déroulement d'un accompagnement</h2>
+            </div>
+            <div class="approach-grid">
+                <div class="approach-item">
+                    <div class="approach-number">01</div>
+                    <h3>Premier contact</h3>
+                    <p>
+                        Vous me contactez par téléphone ou via le formulaire. 
+                        Nous échangeons sur votre demande et vos disponibilités 
+                        pour convenir d'un premier rendez-vous.
+                    </p>
+                </div>
+                <div class="approach-item">
+                    <div class="approach-number">02</div>
+                    <h3>Première séance</h3>
+                    <p>
+                        Je me déplace à votre domicile ou dans votre structure. 
+                        Cette première rencontre permet de faire connaissance, 
+                        de définir vos attentes et de poser le cadre de travail.
+                    </p>
+                </div>
+                <div class="approach-item">
+                    <div class="approach-number">03</div>
+                    <h3>Suivi personnalisé</h3>
+                    <p>
+                        Nous avançons ensemble à votre rythme. La fréquence 
+                        et la durée de l'accompagnement s'adaptent à vos besoins 
+                        et à l'évolution de votre situation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Zone Section -->
+    <section class="zone" id="zone">
+        <div class="zone-container">
+            <div class="section-header">
+                <p class="section-tag">Zone d'intervention</p>
+                <h2 class="section-title">Je me déplace chez vous à La Réunion</h2>
+            </div>
+            <div class="zone-content">
+                <div class="zone-map">
+                    <div class="zone-map-placeholder">
+                        <span>🗺️</span>
+                        <p>[Carte de La Réunion]<br>
+                        <small>Possibilité d'intégrer Google Maps ou une image</small></p>
+                    </div>
+                </div>
+                <div class="zone-details">
+                    <h3>Secteurs desservis</h3>
+                    <ul class="zone-list">
+                        <li>Saint-Denis et sa région</li>
+                        <li>Saint-Paul / Le Port</li>
+                        <li>Saint-Pierre et le Sud</li>
+                        <li>Saint-André / Saint-Benoît (Est)</li>
+                        <li>Les hauts sur demande</li>
+                    </ul>
+                    <div class="zone-note">
+                        <p>
+                            <strong>💡 Bon à savoir :</strong> Les frais de déplacement 
+                            sont inclus dans mes tarifs pour les secteurs principaux. 
+                            Pour les zones éloignées, un supplément peut s'appliquer 
+                            (à définir ensemble).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifs Section -->
+    <section class="tarifs" id="tarifs">
+        <div class="tarifs-container">
+            <div class="section-header">
+                <p class="section-tag">Tarifs</p>
+                <h2 class="section-title">Des consultations accessibles</h2>
+            </div>
+            <div class="tarifs-grid">
+                <div class="tarif-card">
+                    <h3 class="tarif-title">Consultation individuelle</h3>
+                    <p class="tarif-duration">Durée : 45 à 60 minutes</p>
+                    <div class="tarif-price">[XX]€ <span>/ séance</span></div>
+                    <p class="tarif-description">
+                        Séance individuelle à votre domicile. 
+                        Accompagnement personnalisé pour adultes.
+                    </p>
+                </div>
+                <div class="tarif-card featured">
+                    <div class="tarif-badge">Populaire</div>
+                    <h3 class="tarif-title">Consultation couple/famille</h3>
+                    <p class="tarif-duration">Durée : 1h à 1h30</p>
+                    <div class="tarif-price">[XX]€ <span>/ séance</span></div>
+                    <p class="tarif-description">
+                        Séance à plusieurs pour travailler 
+                        sur les dynamiques relationnelles.
+                    </p>
+                </div>
+            </div>
+            <div class="tarifs-note">
+                <p>
+                    <strong>💳 Moyens de paiement :</strong> Espèces, chèque, virement<br>
+                    <strong>📄 Remboursement :</strong> Les consultations peuvent être 
+                    partiellement prises en charge par certaines mutuelles. 
+                    Une facture vous sera remise sur demande.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="section-header">
+                <p class="section-tag">Contact</p>
+                <h2 class="section-title">Prenons contact</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>À votre écoute</h3>
+                    <p>
+                        N'hésitez pas à me contacter pour toute question 
+                        ou pour prendre rendez-vous. Je vous répondrai 
+                        dans les meilleurs délais.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="tel:+262692XXXXXX" class="contact-method">
+                            <div class="contact-method-icon">📞</div>
+                            <div>
+                                <div class="contact-method-text">0692 XX XX XX</div>
+                                <div class="contact-method-label">Appel ou SMS</div>
+                            </div>
+                        </a>
+                        <a href="mailto:contact@exemple.re" class="contact-method">
+                            <div class="contact-method-icon">✉️</div>
+                            <div>
+                                <div class="contact-method-text">contact@exemple.re</div>
+                                <div class="contact-method-label">Email</div>
+                            </div>
+                        </a>
+                        <a href="#rdv" class="contact-method" id="rdv">
+                            <div class="contact-method-icon">📅</div>
+                            <div>
+                                <div class="contact-method-text">Prendre RDV en ligne</div>
+                                <div class="contact-method-label">Calendly / Doctolib</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" action="https://formspree.io/f/[VOTRE_ID]" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Type de demande</label>
+                            <select id="subject" name="subject">
+                                <option value="">Sélectionnez...</option>
+                                <option value="particulier">Consultation particulier</option>
+                                <option value="couple">Consultation couple/famille</option>
+                                <option value="structure">Intervention en structure</option>
+                                <option value="entreprise">Entreprise / RPS</option>
+                                <option value="autre">Autre demande</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Décrivez brièvement votre demande..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            Envoyer ma demande
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <h3>[Nom Prénom]</h3>
+                    <p>
+                        Psychologue clinicienne à domicile à La Réunion.<br>
+                        Accompagnement des particuliers et des professionnels 
+                        dans un cadre bienveillant et confidentiel.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#tarifs">Tarifs</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#zone">Zone d'intervention</a></li>
+                        <li><a href="#rdv">Prendre RDV</a></li>
+                        <li><a href="#mentions">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2024 [Nom Prénom] - Psychologue à domicile | N° ADELI : [Numéro]
+                </p>
+                <div class="footer-legal">
+                    <a href="#mentions">Mentions légales</a>
+                    <a href="#confidentialite">Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation scroll effect
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile navigation toggle
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Smooth reveal on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .approach-item, .tarif-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
